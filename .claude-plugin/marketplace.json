@@ -1,0 +1,5 @@
+{
+  "name": "snow-day",
+  "owner": { "name": "MyAiFreedomSystems" },
+  "plugins": [{ "name": "snow-day", "source": "./" }]
+}
