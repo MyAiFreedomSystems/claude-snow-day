@@ -9,7 +9,7 @@ If you use the free "ribbon" usage band, its brown background turns dark blue to
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install snow-day --marketplace MyAiFreedomSystems/snow-day
+/plugin install snow-day --marketplace MyAiFreedomSystems/claude-snow-day
 ```
 
 Type `y` when it asks `Add marketplace?`, then pick the **user** scope with Enter.
@@ -17,9 +17,9 @@ Type `y` when it asks `Add marketplace?`, then pick the **user** scope with Ente
 From a shell:
 
 ```
-claude plugin install snow-day --marketplace MyAiFreedomSystems/snow-day
+claude plugin install snow-day --marketplace MyAiFreedomSystems/claude-snow-day
 ```
 
-In the Claude desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `MyAiFreedomSystems/snow-day`, then **Add plugin**.
+In the Claude desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `MyAiFreedomSystems/claude-snow-day`, then **Add plugin**.
 
 The look shows in the desktop and mobile apps. The terminal draws no backgrounds.
